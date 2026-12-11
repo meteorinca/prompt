@@ -48,5 +48,15 @@
     "id": "kimi-widget",
     "title": "Kimi Widget",
     "file": "prompts/kimi-widget.md"
+  },
+  {
+    "id": "no-ai-aesthetics",
+    "title": "No AI Aesthetics",
+    "file": "prompts/no-ai-aesthetics.md"
+  },
+  {
+    "id": "no-copy-cliches",
+    "title": "No Copy Cliches",
+    "file": "prompts/no-copy-cliches.md"
   }
 ]
